@@ -1,0 +1,12 @@
+CVE: CVE-2026-85722
+GHSA: GHSA-6j45-w2wp-gg6g
+Repository: tinyhttp/tinyhttp
+Stars at reproduction: 2914
+Package: @tinyhttp/send
+Vulnerable version: 2.2.5
+Fixed version: 2.2.6
+Tag commit: 00260ebf2fa3f1e654347445cbdc7c67746815c3
+Fix commit: 65fa2f76313835ab5a5562c1a900f0760a7b60c2
+YASA baseline: eb812a9abfc8faf6fdb41627f3519aa7ce126201
+Runtime: Windows / Node.js v22.24.0
+Claim comment: https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8235366926

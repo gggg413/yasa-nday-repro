@@ -1,0 +1,5 @@
+{
+  "normal_file": "this file is inside the uploads directory",
+  "traversal_file": "YASA_CVE_2026_85722_SECRET_OUTSIDE_UPLOADS",
+  "escaped": true
+}

@@ -1,0 +1,11 @@
+{
+  "name": "cve-2026-85722-repro",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tinyhttp/app": "2.2.4"
+  },
+  "overrides": {
+    "@tinyhttp/send": "2.2.5"
+  }
+}
