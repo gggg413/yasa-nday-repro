@@ -1,5 +1,7 @@
 # 使用 YASA 复现 JavaScript CVE-2026-85722
 
+> 其他复现报告：[CVE-2026-34523 / SillyTavern](CVE-2026-34523/README.md)
+
 ## 1. 漏洞背景
 
 | 项目 | 内容 |
